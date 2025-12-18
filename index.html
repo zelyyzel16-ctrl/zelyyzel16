@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Data Diri</title>
+    <!-- Google Fonts for Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons (Optional usage for aesthetics) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <main class="container">
+        <!-- Profile Header / Hero Section -->
+        <header class="profile-card hero-glass">
+            <div class="profile-image-container">
+                <img src="profile.png" alt="Foto Profil" class="profile-img">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span id="status-text">Mahasiswa Aktif</span>
+                </div>
+            </div>
+            <div class="profile-intro">
+                <h1 class="name-title">Zelzeli Dulianda</h1>
+                <p class="role-subtitle">Mahasiswa Sistem Informasi</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Personal Details Grid -->
+        <section class="details-grid">
+            <!-- Left Column: Personal Info -->
+            <div class="info-card glass-panel" data-aos="fade-up">
+                <div class="card-header">
+                    <i class="fas fa-user-circle"></i>
+                    <h2>Data Pribadi</h2>
+                </div>
+                <div class="info-list">
+                    <div class="info-item">
+                        <span class="label">Alamat</span>
+                        <span class="value">Wanasaba</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Tempat, Tanggal Lahir</span>
+                        <!-- Change the data-birth attribute to your actual birth date (YYYY-MM-DD) -->
+                        <span class="value" id="dob-display" data-birth="2006-02-26">Wanasaba, 26 Februari 2006</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Usia</span>
+                        <span class="value" id="age-display">19 Tahun</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Agama</span>
+                        <span class="value">Islam</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Physical & Stats -->
+            <div class="stats-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-header">
+                    <i class="fas fa-heartbeat"></i>
+                    <h2>Statistik Fisik</h2>
+                </div>
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fas fa-ruler-vertical"></i></div>
+                        <div class="stat-value">150 <small>cm</small></div>
+                        <div class="stat-label">Tinggi Badan</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fas fa-weight"></i></div>
+                        <div class="stat-value">65 <small>kg</small></div>
+                        <div class="stat-label">Berat Badan</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education-section glass-panel full-width" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-header">
+                <i class="fas fa-graduation-cap"></i>
+                <h2>Jejak Pendidikan</h2>
+            </div>
+
+            <div class="education-timeline">
+                <div class="edu-item active">
+                    <div class="edu-dot"></div>
+                    <div class="edu-content">
+                        <h3>Universitas Hamzanwadi </h3>
+                        <span class="edu-year">2024 - Sekarang</span>
+                        <p>Jurusan sistem informasi</p>
+                        <div class="nim-badge">NIM: 240602066</div>
+                    </div>
+                </div>
+
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="edu-content">
+                        <h3>SMK NWDI WANASABA</h3>
+                        <span class="edu-year">2021 - 2024</span>
+                        <p>Jurusan MULTIMEDIA</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
